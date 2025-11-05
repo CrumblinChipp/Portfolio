@@ -1,0 +1,166 @@
+/* General page layout */
+body {
+    background-color: #f5f5f5;
+    font-family: 'Arial', sans-serif;
+    color: #222;
+    margin: 0;
+    padding: 0;
+}
+
+.edit-container form.edit-form {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+/* Main container */
+.edit-container {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    max-width: 1000px;
+    margin: 50px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    background: #fff;
+}
+
+/* Left content */
+.sidebar {
+    background-color: #bfffc4;
+    flex: 0 0 35%;
+    padding: 30px 25px;
+    box-sizing: border-box;
+}
+
+.sidebar h2 {
+    color: #1b6b1b;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.sidebar label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    color: #308200ff;
+}
+
+.sidebar input,
+.sidebar textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: none;
+    border-bottom: 2px solid #004d00;
+}
+
+.profile-preview {
+    display: block;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border: 3px solid #fff;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+/* main content */
+.main-content {
+    flex: 1 1 65%;
+    padding: 40px 30px;
+}
+
+.main-content h2 {
+    color: #1b6b1b;
+    font-size: 22px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #1b6b1b;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.main-content label {
+    display: block;
+    font-weight: bold;
+    margin-top: 20px;
+    color: #308200ff;
+}
+
+.main-content input,
+.main-content textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: none;
+    border-bottom: 2px solid #004d00;
+    resize: none;
+}
+
+/* Button styling */
+.btn-save {
+    background-color: #1b6b1b;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 6px;
+    font-size: 16px;
+    margin-top: 25px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-save:hover {
+    color: black;
+    background-color: white;
+    border: 2px solid #1b6b1b;
+    border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+    .edit-container {
+        flex-direction: column;
+    }
+
+    .sidebar, .main-content {
+        flex: 1 1 100%;
+    }
+}
+
+.field-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.field-row input {
+    flex: 1;
+}
+
+/* Simple red X button */
+.remove-field-btn {
+    background-color: transparent;
+    color: #d9534f;
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1;
+    cursor: pointer;
+    margin-left: 1px;
+    transition: color 0.2s ease;
+}
+
+.remove-field-btn:hover {
+    color: #b52b27;
+}
+
+.secondary-btn {
+    background-color: rgba(255, 255, 255, 0);
+    border: none;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #308200ff;
+}
